@@ -13,7 +13,7 @@ exists() {
 # however, this could be set explicitly, e.g.
 #   exenam="/usr/local/bin/dcm2niix_stable"
 
-exenam=${examnam:-dcm2niix}
+exenam=${exenam:-dcm2niix}
 
 #basedir is folder with "Ref" and "In" subfolders.
 # we assume it is the same same folder as the script
